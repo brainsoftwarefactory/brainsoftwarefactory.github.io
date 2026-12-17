@@ -42,6 +42,7 @@ brainsoftwarefactory.github.io/
 │   ├── js/
 │   │   ├── app.js             # Menú, celulares animados, scroll de casos, filtros, reveals
 │   │   ├── stories.js         # Conversaciones de ejemplo de los celulares
+│   │   ├── phone.js           # Pantallas tipo iPhone de cada canal (WhatsApp, Instagram, web, llamada, video)
 │   │   └── contact-form.js    # Envío del formulario (webhook n8n → Chatwoot)
 │   ├── fonts/                 # Plus Jakarta Sans y Spline Sans Mono (OFL)
 │   └── img/
